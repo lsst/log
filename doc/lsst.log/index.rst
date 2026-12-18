@@ -7,6 +7,21 @@ lsst.log
 ########
 
 The ``lsst.log`` module provides logging for C++ and Python.
+It's built on `log4cxx <https://logging.apache.org/log4cxx/>`_, and messages logged from Python can be forwarded to the Python `logging` module, and vice versa.
+
+.. _lsst.log-using-toc:
+
+Using lsst.log
+==============
+
+.. toctree::
+   :maxdepth: 1
+
+   using-lsst-log
+   configuration
+   mdc
+   python-logging
+   benchmarks
 
 .. _lsst.log-contributing:
 
