@@ -328,6 +328,7 @@ log4j.appender.CA.layout.ConversionPattern=%-5p - %m %X%n
         lwp1 = log.lwpID()
         lwp2 = log.lwpID()
 
+        self.assertIsInstance(lwp1, int)
         self.assertEqual(lwp1, lwp2)
 
     def testLogger(self):
