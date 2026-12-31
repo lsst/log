@@ -325,7 +325,8 @@ def critical(fmt, *args):
 
 
 def lwpID():
-    return Log.lwpID
+    """Return the number that the operating system gives to this thread."""
+    return Log.getDefaultLogger().lwpID()
 
 
 def getLevelName(level):
